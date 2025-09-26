@@ -129,6 +129,16 @@ Notes:
   - Report any issues to [azure-dev](https://github.com/Azure/azure-dev/issues) repo.
   - [FAQ and troubleshoot](https://learn.microsoft.com/azure/developer/azure-developer-cli/troubleshoot?tabs=Browser) for azd.
 
+## Architecture Documentation
+
+📚 **Comprehensive architecture documentation is available in the [docs](./docs/) directory:**
+
+- **[Architecture Overview](./docs/ARCHITECTURE.md)** - Complete system architecture analysis
+- **[Architecture Diagrams](./docs/ARCHITECTURE_DIAGRAMS.md)** - Visual system representations
+- **[Modernization Recommendations](./docs/MODERNIZATION_RECOMMENDATIONS.md)** - Performance and scalability improvements
+- **[Implementation Guide](./docs/IMPLEMENTATION_GUIDE.md)** - Development workflows and patterns
+- **[Documentation Index](./docs/README.md)** - Documentation overview and quick start
+
 ## Contributing
 
 For more information on contributing to this repo, read [the contribution documentation](./CONTRIBUTING.md) and [the Code of Conduct](CODE-OF-CONDUCT.md).
