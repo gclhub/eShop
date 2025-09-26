@@ -103,7 +103,7 @@ public class CatalogService
 **Recommendation**: Advanced async patterns and background processing
 
 ```csharp
-// Enhanced background processing with Channels
+// Enhanced background processing with System.Threading.Channels
 public class OrderProcessingService : BackgroundService
 {
     private readonly Channel<OrderProcessingRequest> _channel;

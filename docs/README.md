@@ -102,7 +102,7 @@ For developers new to the project:
 ### Running the Application
 ```bash
 # Clone and setup
-git clone https://github.com/gclhub/eShop.git
+git clone https://github.com/dotnet/eShop.git
 cd eShop
 dotnet workload restore
 dotnet restore eShop.Web.slnf
@@ -258,7 +258,7 @@ This documentation should be updated when:
 - Security patterns are updated
 - Technology stack components are upgraded
 
-**Last Updated**: December 2024  
+**Last Updated**: September 2024  
 **Version**: 1.0  
 **Maintainers**: Architecture Team
 

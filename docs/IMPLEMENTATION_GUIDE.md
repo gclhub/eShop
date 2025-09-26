@@ -18,7 +18,7 @@ This guide provides comprehensive information for developers joining the eShop p
 
 ```bash
 # Clone the repository
-git clone https://github.com/gclhub/eShop.git
+git clone https://github.com/dotnet/eShop.git
 cd eShop
 
 # Install required .NET workloads
