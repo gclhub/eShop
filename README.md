@@ -6,6 +6,49 @@ A reference .NET application implementing an e-commerce website using a services
 
 ![eShop homepage screenshot](img/eshop_homepage.png)
 
+## 📋 Table of Contents
+- [Getting Started](#getting-started)
+- [Architecture Documentation](#architecture-documentation)
+- [Developer Resources](#developer-resources)
+- [Contributing](#contributing)
+- [eShop on Azure](#eshop-on-azure)
+
+## 📚 Architecture Documentation
+
+For new developers joining this project, comprehensive documentation is available:
+
+### 🏗️ Architecture Overview
+- **[Architecture Overview](docs/architecture-overview.md)** - Complete system architecture, service details, and technology stack
+- **[Architecture Diagrams](docs/architecture-diagrams.md)** - Visual diagrams showing system structure, data flow, and deployment patterns
+- **[Service Interactions](docs/service-interactions.md)** - Detailed service communication patterns and data flows
+
+### 🚀 Modernization & Performance
+- **[Modernization Recommendations](docs/modernization-recommendations.md)** - Comprehensive modernization roadmap with performance improvements and best practices
+
+### 👩‍💻 Developer Resources
+- **[Developer Guide](docs/developer-guide.md)** - Step-by-step development guide, debugging tips, and common tasks
+
+### 🏛️ System Architecture Summary
+
+**eShop** demonstrates a modern microservices architecture with:
+
+- **🔐 Identity API**: OAuth2/OpenID Connect authentication with IdentityServer
+- **📦 Catalog API**: Product management with AI-powered search (pgvector)
+- **🛒 Basket API**: High-performance gRPC shopping cart with Redis
+- **📋 Ordering API**: Complex order management with Domain-Driven Design
+- **🔔 Webhooks API**: Event notification system for external integrations
+- **🌐 Web App**: Server-side Blazor application with real-time features
+- **📱 Mobile App**: Cross-platform MAUI application
+- **⚙️ Background Services**: Order and payment processing workers
+
+**Key Technologies:**
+- .NET 10.0 with .NET Aspire orchestration
+- PostgreSQL with pgvector for AI capabilities  
+- Redis for caching and sessions
+- RabbitMQ for event-driven communication
+- OpenAI/Ollama for AI features
+- Docker containerization ready
+
 ## Getting Started
 
 This version of eShop is based on .NET 9. 
